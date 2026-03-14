@@ -537,6 +537,8 @@
         padding: 15px;
         text-align: center;
     }
+
+    
 @media (max-width:1130px)
     {
         .nav-head .line1 
@@ -641,7 +643,7 @@
 {
     .icon img
     {
-      margin-left: 200px;
+       margin-left: 200px;
     }
     .sam
     {
@@ -694,11 +696,11 @@
 {
     .icon img
     {
-        margin-left: 100px;
+        margin-left: 160px;
     }
     .sam
     {
-        margin-left: 100px;
+        margin-left: 150px;
     }
     .service-box
     {
@@ -718,11 +720,7 @@
     }
     .contact-map iframe
     {
-        width: 100%;
-    }
-    .contact-map iframe
-    {
-        width: 300px;   
+        width: 120%;
     }
     .contact.table
     {
@@ -738,7 +736,6 @@
     }
     .pq1
     {
-        
         width: 150px;
         margin-left: 40px;
     }
