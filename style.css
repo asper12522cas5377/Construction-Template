@@ -393,7 +393,10 @@
     {
         display: flex;
         justify-content: space-between;
-        margin: 30px 20px;
+    }
+    .contact .table
+    {
+        margin: auto;
     }
     .z1
     {
@@ -412,16 +415,6 @@
     {
         width: 100%;
         height: 100%;
-    }
-    .contact.table
-    {
-        display: grid;
-        padding: 10px;
-        font-size: 50px;
-        background-color: aqua;
-        margin-left: 20px;
-        width: 400px;
-        height: 480px;
     }
     .table input,textarea
     {
@@ -538,221 +531,761 @@
         text-align: center;
     }
 
-    
-@media (max-width:1130px)
+    /* responsive fixes */
+    img
     {
-        .nav-head .line1 
+        max-width: 100%;
+        height: auto;
+    }
+    body
+    {
+        overflow-x: hidden;
+    }
+    .project-cate .project-card
+    {
+        border: 2px solid blueviolet;
+        width: calc(33.333% - 20px);
+        box-shadow: 5px 3px 4px;
+        padding: 8px;
+        position: relative;
+    }
+    .project-cate .project-card img
+    {
+        width: 100%;
+        padding: 5px;
+        display: block;
+    }
+    .thead
+    {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px;
+        color: aqua;
+    }
+    .contact .table
+    {
+        display: grid;
+        gap: 15px;
+        padding: 10px;
+        background-color: aqua;
+        width: 400px;
+        min-height: 480px;
+    }
+
+    @media (max-width: 1200px)
+    {
+        .main-text
         {
-            display: none;
+            margin-left: 80px;
         }
-        .navbar
-        {
-            flex-wrap: wrap;
-        }
-        .icon-links
-        {
-          flex-wrap: wrap;
-        }
-        /* .contact-map iframe
+        .about-img img
         {
             width: 500px;
-        } */
-      
-    }
-@media (max-width:990px)
-    {
-        .nav-head 
-        {
-            flex-direction: column;
-            /* display: none; */
-        }
-        .nav-head .line p i
-        {
-            display: none;
-        }
-        .icon-links ul li a
-        {
-            flex-wrap: wrap;
-        }
-        .navbar
-        {
-            flex-direction: column;
-        }
-        .main
-        {
-            flex-direction: column;
-        }
-        .services
-        {
-            flex-direction: column;
-        }
-        .about
-        {
-            flex-direction: column;
-        }
-        .projects
-        {
-            flex-direction: column;
-        }
-        .project-links ul li
-        {
-            flex-wrap: wrap;
-        }
-        .testi
-        {
-            flex-direction: column;
         }
         .contain
         {
-            margin-left: 150px;
-        }
-        .contain p   
-        {
-            font-size: 15px;
-        }
-        .dot
-        {
-            margin-left: -400px;
+            margin-left: 300px;
+            margin-right: 40px;
         }
         .img-11
         {
-            margin-left: 70px;
+            margin-left: 220px;
         }
-        .why
+        .dot
         {
-            flex-direction: column;
+            padding-left: 55%;
+        }
+        .contact-map
+        {
+            width: 55%;
         }
         .pq1
         {
-            margin-left: 200px;
+            margin-left: 50%;
+        }
+    }
+
+    @media (max-width: 992px)
+    {
+        .nav-head
+        {
+            height: auto;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+        .nav-head .line
+        {
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .navbar
+        {
+            flex-wrap: wrap;
+            align-items: center;
+            padding: 10px;
+        }
+        .navbar ul
+        {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+        .sam
+        {
+            height: 40px;
+        }
+        .service-container
+        {
+            flex-wrap: wrap;
+            padding: 30px;
+        }
+        .service-box
+        {
+            width: 45%;
+        }
+        .about
+        {
+            align-items: center;
+            gap: 25px;
+        }
+        .about-img img
+        {
+            width: 420px;
+            height: 320px;
+        }
+        .project-cate .project-card
+        {
+            width: calc(50% - 20px);
+        }
+        .contain
+        {
+            max-width: none;
+            height: auto;
+            margin: 30px 40px;
+            padding: 20px;
+        }
+        .img-11
+        {
+            position: static;
+            display: block;
+            margin: 20px auto 0;
+        }
+        .dot
+        {
+            padding-left: 0;
+            text-align: center;
         }
         .contact
         {
-            flex-direction: column;
-        } 
+            gap: 20px;
+        }
+        .contact .table
+        {
+            width: 40%;
+        }
+        .table input,textarea
+        {
+            width: 100%;
+            margin-left: 0;
+        }
         .contact-map
         {
-            width: 80%;
+            width: 60%;
         }
-        .contact-map iframe
+        .foot-img
         {
-            width: 500px;   
+            flex-wrap: wrap;
+            gap: 30px;
         }
-    } 
-@media (max-width:768px)
-{
-    .icon img
-    {
-       margin-left: 200px;
-    }
-    .sam
-    {
-        margin-left: 200px;
-    }
-    .navbar ul
-    {
-        flex-direction: column;
-        text-align: center;
-    }
-     .main-text
-    {
-        margin-left: 50px;
-        font-size: 20px;
-    }
-    .service-container
-    {
-        flex-wrap: wrap;
-    }
-    .service-box
-    {
-        width: 45%;
-    }
-    .about-img img
-    {
-        max-height: 300px;
-        width:100%;
-    }
-    .contain
-    {
-        overflow: scroll;
-    }
-     .dot
-    {
-        padding-left: 600px;
-    }
-    .letter input,button
-    {
-        width: 200px;
-        height: 40px;  
-    }
-    .fonciy
-    {
-        margin-left: 150px;
+        .fonciy
+        {
+            margin-left: 0;
+            gap: 30px;
+        }
     }
 
-}   
+    @media (max-width: 768px)
+    {
+        .nav-head,
+        .navbar,
+        .about,
+        .contact,
+        .icons-1,
+        .foot-img,
+        .fonciy
+        {
+            flex-direction: column;
+            text-align: center;
+        }
+        .nav-head
+        {
+            margin: 0;
+        }
+        .nav-head .line,
+        .line1
+        {
+            justify-content: center;
+        }
+        .navbar ul
+        {
+            flex-direction: column;
+            align-items: center;
+        }
+        .navbar ul li
+        {
+            margin-top: 5px;
+        }
+        .main
+        {
+            min-height: 420px;
+        }
+        .main-text
+        {
+            margin-left: 0;
+            padding: 50px 20px 0;
+            font-size: 22px;
+            text-align: center;
+        }
+        .main button
+        {
+            margin-top: 10px;
+        }
+        .services,
+        .projects,
+        .why
+        {
+            margin: 20px 12px;
+        }
+        .service-text
+        {
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+        .service-container
+        {
+            padding: 20px;
+            margin-top: 20px;
+        }
+        .service-box,
+        .project-cate .project-card,
+        .about-text,
+        .contact .table,
+        .contact-map
+        {
+            width: 100%;
+        }
+        .about
+        {
+            margin-top: 40px;
+        }
+        .about-img img
+        {
+            width: 100%;
+            height: auto;
+        }
+        .project-links h1
+        {
+            margin-bottom: 20px;
+        }
+        .project-links ul
+        {
+            justify-content: center;
+            gap: 8px;
+        }
+        .project-cate
+        {
+            margin: 10px 0;
+        }
+        .project-card i
+        {
+            margin-top: -120px;
+            margin-left: 40%;
+        }
+        .testi h1
+        {
+            padding-top: 45px;
+        }
+        .container-1
+        {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .why
+        {
+            margin-left: 12px;
+        }
+        .pq1
+        {
+            display: block;
+            margin: 0 auto;
+        }
+        .z1
+        {
+            margin-left: 0;
+            text-align: center;
+        }
+        .contact-map
+        {
+            height: 350px;
+        }
+        .contact button
+        {
+            margin-left: 0;
+        }
+        .feedback h3
+        {
+            margin-left: 0;
+        }
+        .letter input,button
+        {
+            width: 100%;
+            max-width: 300px;
+        }
+        .p
+        {
+            height: auto;
+        }
+    }
 
-@media (max-width:540px)
-{
-    .icon img
+    @media (max-width: 480px)
     {
-        margin-left: 160px;
+        .nav-head i
+        {
+            font-size: 18px;
+        }
+        .main
+        {
+            min-height: 360px;
+        }
+        .main-text
+        {
+            font-size: 16px;
+            padding-top: 35px;
+        }
+        .main button,
+        .about-text button,
+        .pq1,
+        .contact button
+        {
+            width: 130px;
+            font-size: 14px;
+        }
+        .service-container
+        {
+            padding: 15px 8px;
+        }
+        .service-box h3,
+        .project-card h3
+        {
+            font-size: 20px;
+        }
+        .contain
+        {
+            margin: 20px 12px;
+            padding: 15px;
+        }
+        .nox-1 img
+        {
+            height: 80px;
+            width: 80px;
+        }
+        .contact .table
+        {
+            min-height: auto;
+        }
+        .contact-map
+        {
+            height: 280px;
+        }
+        .feedback img
+        {
+            width: 80px;
+        }
+        .fonci-img img
+        {
+            width: 150px;
+        }
     }
-    .sam
+   
+
+    /* responsive fixes */
+    img
     {
-        margin-left: 150px;
+        max-width: 100%;
+        height: auto;
     }
-    .service-box
+    body
     {
-        width: 90%;
+        overflow-x: hidden;
     }
-    .project-card img
+    .project-cate .project-card
     {
-        width: 80%;   
+        border: 2px solid blueviolet;
+        width: calc(33.333% - 20px);
+        box-shadow: 5px 3px 4px;
+        padding: 8px;
+        position: relative;
     }
-    .project-card i
+    .project-cate .project-card img
     {
-        display: none;
+        width: 100%;
+        padding: 5px;
+        display: block;
     }
-    .contain
+    .thead
     {
-        width: 190px;
+        display: flex;
+        justify-content: space-between;
+        padding: 10px;
+        color: aqua;
     }
-    .contact-map iframe
+    .contact .table
     {
-        width: 120%;
-    }
-    .contact.table
-    {
-        font-size: 30px;
+        display: grid;
+        justify-content: center;
+        gap: 15px;
+        padding: 10px;
         background-color: aqua;
-        margin-left: 20px;
-        width: 300px;
+        width: 350px;
+        min-height: 480px;
     }
-    .table input,textarea
+
+    @media (max-width: 1200px)
     {
-        width: 200px;
-        margin-left: 10px;
+        .main-text
+        {
+            margin-left: 80px;
+        }
+        .about-img img
+        {
+            width: 500px;
+        }
+        .contain
+        {
+            margin-left: 300px;
+            margin-right: 40px;
+        }
+        .img-11
+        {
+            margin-left: 220px;
+        }
+        .dot
+        {
+            padding-left: 55%;
+        }
+        .contact-map
+        {
+            width: 55%;
+        }
+        .pq1
+      {
+         margin-left: 50%;
+        }
     }
-    .pq1
+
+    @media (max-width: 992px)
+   {
+       .nav-head
+        {
+            height: auto;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+        .nav-head .line
+        {
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .navbar
+        {
+            flex-wrap: wrap;
+            align-items: center;
+            padding: 10px;
+        }
+        .navbar ul
+        {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+        .sam
+        {
+            height: 40px;
+        }
+        .service-container
+        {
+            flex-wrap: wrap;
+           padding: 30px;
+       }
+        .service-box
+        {
+            width: 45%;
+       }
+        .about
+       {
+            align-items: center;
+            gap: 25px;
+        }
+       .about-img img
+        {
+            width: 420px;
+            height: 320px;
+        }
+        .project-cate .project-card
+        {
+            width: calc(50% - 20px);
+        }
+        .contain
+        {
+            max-width: none;
+            height: auto;
+            margin: 30px 40px;
+            padding: 20px;
+        }
+        .img-11
+        {
+            position: static;
+            display: block;
+            margin: 20px auto 0;
+        }
+        .dot
+        {
+            padding-left: 0;
+            text-align: center;
+        }
+        .contact
+        {
+            gap: 20px;
+        }
+        /* .contact .table
+        {
+            width: 40%;
+        } */
+        .table input,textarea
+        {
+            width: 100%;
+            margin-left: 0;
+        }
+        .contact-map
+        {
+            width: 60%;
+        }
+        .foot-img
+        {
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .fonciy
+        {
+            margin-left: 0;
+            gap: 30px;
+        }
+    }
+
+    @media (max-width: 768px)
     {
-        width: 150px;
-        margin-left: 40px;
+        .nav-head,
+        .navbar,
+        .about,
+        .contact,
+        .icons-1,
+        .foot-img,
+        .fonciy
+        {
+            flex-direction: column;
+            text-align: center;
+        }
+        .nav-head
+        {
+            margin: 0;
+        }
+        .nav-head .line,
+        .line1
+        {
+            justify-content: center;
+        }
+        .navbar ul
+        {
+            flex-direction: column;
+            align-items: center;
+        }
+        .navbar ul li
+        {
+            margin-top: 5px;
+        }
+        .main
+        {
+            min-height: 420px;
+        }
+        .main-text
+        {
+            margin-left: 0;
+            padding: 50px 20px 0;
+            font-size: 22px;
+            text-align: center;
+        }
+        .main button
+        {
+            margin-top: 10px;
+        }
+        .services,
+        .projects,
+        .why
+        {
+            margin: 20px 12px;
+        }
+        .service-text
+        {
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+        .service-container
+        {
+            padding: 20px;
+            margin-top: 20px;
+        }
+        .service-box,
+        .project-cate .project-card,
+        .about-text,
+        .contact .table,
+        .contact-map
+        {
+            width: 100%;
+        }
+        .about
+        {
+            margin-top: 40px;
+        }
+        .about-img img
+        {
+            width: 100%;
+            height: auto;
+        }
+        .project-links h1
+        {
+            margin-bottom: 20px;
+        }
+        .project-links ul
+        {
+            justify-content: center;
+            gap: 8px;
+        }
+        .project-cate
+        {
+            margin: 10px 0;
+        }
+        .project-card i
+        {
+            margin-top: -120px;
+            margin-left: 40%;
+        }
+        .testi h1
+        {
+            padding-top: 45px;
+        }
+        .container-1
+        {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .why
+        {
+            margin-left: 12px;
+        }
+        .pq1
+        {
+            display: block;
+            margin: 0 auto;
+        }
+        .z1
+        {
+            margin-left: 0;
+            text-align: center;
+        }
+        .contact-map
+        {
+            height: 350px;
+        }
+        .contact button
+        {
+            margin-left: 0;
+        }
+        .feedback h3
+        {
+            margin-left: 0;
+        }
+        .letter input,button
+        {
+            width: 100%;
+            max-width: 300px;
+        }
+        .p
+        {
+            height: auto;
+        }
     }
-    .icons-1
+
+    @media (max-width: 480px)
     {
-        flex-direction: column;
-        flex-wrap: wrap;
+        .nav-head i
+       {
+            font-size: 18px;
+       }
+        .main
+        {
+            min-height: 360px;
+        }
+        .main-text
+        {
+            font-size: 16px;
+            padding-top: 35px;
+        }
+        .main button,
+        .about-text button,
+        .pq1,
+        .contact button
+        {
+            width: 130px;
+            font-size: 14px;
+        }
+        .service-container
+        {
+            padding: 15px 8px;
+        }
+        .service-box h3,
+        .project-card h3
+        {
+            font-size: 20px;
+        }
+        .contain
+        {
+            margin: 20px 12px;
+            padding: 15px;
+        }
+        .nox-1 img
+        {
+            height: 80px;
+            width: 80px;
+        }
+        /* .contact .table
+        {
+            min-height: auto;
+        } */
+        .contact-map
+        {
+            height: 280px;
+        }
+        .feedback img
+        {
+            width: 80px;
+        }
+        .fonci-img img
+        {
+            width: 150px;
+        }
     }
-    .foot-img
-    {
-        flex-direction: column;
-        flex-wrap: wrap;
-        text-align: center;
-    }
-    .fonciy
-    {
-        flex-direction: column;
-        flex-wrap: wrap;
-    }
-}
+ 
